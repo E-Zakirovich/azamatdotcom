@@ -13,16 +13,17 @@ import frontend from "./../public/code.png"
 import dataanalytics from "./../public/analysis.png"
 
 import hogwarts from "./../public/hogwarts.png"
-import resit from "./../public/resit.png"
-import micrograd from "./../public/micrograd.png"
-import website from "./../public/azamatdotcom.png"
+// import resit from "./../public/resit.png"
+// import micrograd from "./../public/micrograd.png"
+// import website from "./../public/azamatdotcom.png"
 
 import tmk from "./../public/tmk.png"
 import agrobank from "./../public/agrobank.jpeg"
+import mlp from "./../public/mlp.gif"
 
-import mask from "./../public/mask.jpeg"
-import animal from "./../public/animal.jpeg"
-import flower from "./../public/flower.jpeg"
+// import mask from "./../public/mask.jpeg"
+// import animal from "./../public/animal.jpeg"
+// import flower from "./../public/flower.jpeg"
 
 function App() {
 
@@ -67,7 +68,7 @@ function App() {
 
             <div className="agrobank-dot"></div>
 
-            <div className="agrobank-year">2023 - 2027</div>
+            <div className="agrobank-year">2026 - current</div>
 
             <img src={agrobank} className="agrobank-university" alt="University" />
 
@@ -227,97 +228,27 @@ function App() {
 
             <div className="biography">
                 <p>
-                    Hi. It is Azamat, and also you can call me Marshall. I like to train my natural intellect with scientific knowledge.
-                    My job is - help people to accelerate their tasks with my special AI models. I would prefer understanding the
+                    Heeeeeeey. It is Azamat E. Zakirovich, but you can call me Marshall. I would like learn the philosophy of everything.
+                    My job is - help people to accelerate their tasks with my AI agents. I would prefer understanding the
                     philosophy behind, rather than remembering random collection of words, and it helps me to think dynamically.
                 </p>
 
-                <p>
-                    These days, I am trying to understand the philosophy behind of AI. That's why, I am following {" "}
+                 <p>
+                    Sometimes, I would like to read religious books written by {" "}
                     <a
-                        href="http://neuralnetworksanddeeplearning.com"
+                        href="https://en.wikipedia.org/wiki/Muhammad_Sadik_Muhammad_Yusuf"
                         target="_blank"
                         rel="noreferrer"
                     >
-                        Neural Networks & Deep Learning
-                    </a>
-                    {" "}
-                    by {" "}
-                    <a
-                        href="https://michaelnielsen.org"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Michael Nielsen
-                    </a>,
-
-                    {" "}
-                    <a
-                        href="https://www.bishopbook.com"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Deep Learning - Foundation and Concepts
-                    </a> by {" "}
-                    <a
-                        href="https://en.wikipedia.org/wiki/Chris_Bishop"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Chris Bishop
-                    </a> and {" "}
-                    <a
-                        href="https://www.linkedin.com/in/hugh-bishop-119075154/"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Hugh Bishop
-                    </a>. To understand the books above, I am also covering
-                    {" "}
-                    <a
-                        href="https://www.udemy.com/course/calculus1/?couponCode=PMNVD2525"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Calculus 1
-                    </a>,
-                    {" "}
-                    <a
-                        href="https://www.udemy.com/course/calculus-2/?couponCode=PMNVD2525"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Calculus 2
-                    </a>,
-                    {" "}
-                    <a
-                        href="https://www.udemy.com/course/linear_algebra/?couponCode=PMNVD2525"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Linear Algebra
-                    </a>,
-                    {" "} and {" "}
-                    <a
-                        href="https://www.udemy.com/course/statistics-probability/?couponCode=PMNVD2525"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        Probability
-                    </a>{" "}.
-                    Yea, it is difficult but worth to sacrifice my life.
+                        Sheikh Mukhammad Sodiq Muhammad Yusuf
+                    </a>{" "}. He wrote a book called Iymon (Faith), and I recommend it to 
+                    every Uzbek Muslim. His books have helped me reach the highest point of my spiritual growth.
                 </p>
 
                 <p>
-                    I have a hobby, I like to solve coding problems related to Design and Analysis of Algorithms. If you interested
-                    {" "}
-                    <a
-                        href="https://leetcode.com/u/azamatzakirovch/"
-                        target="_blank"
-                        rel="noreferrer"
-                    >
-                        press it
-                    </a>{" "} to see my leetcode.
+                 I don't really have a hobby. When I'm bored, I like to read books about Turkic history. Deep down, I know that I am 𐱅𐰇𐰼𐰜 (Türk),
+                  and I feel I need to know my history. Sometimes I watch videos of military fighter jets, and other times I enjoy watching MMA training sessions or boxing.
+                  My ancestors were warriors, and I feel that their blood still runs in me. That's why I'm so interested in the military.
                 </p>
 
                 <p>
@@ -392,6 +323,32 @@ function App() {
         <div className="projects-container">
             <div className="about-me">pet projects</div>
 
+            <div className="ganch-project-container">
+
+                <img className="ganch-project-photo" src={mlp} alt={hogwarts}/>
+
+                <div className="ganch-project-description-container">
+                    <div className="ganch-project-description">
+                        <strong> Python Package called Ganch</strong>.
+                        <br/>
+                        In this project, I made multilayer perceptron from scratch using only python with OOP and numpy library. 
+                        The package is fully costumizable, works same as other frameworks. There is a reason to make it. I want to feel 
+                        what is going on inside of multilayer perceptron. You also can try package. Just write a terminal following code: pip install ganch. 
+                        <br/>
+                        <a
+                            href="https://github.com/E-Zakirovich/ganch"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            Source Code
+                        </a>
+                        
+                    </div>
+                </div>
+            </div>
+
+
+{/* 
             <div className="hogwarts-project-container">
 
                 <img className="hogwarts-project-photo" src={hogwarts} alt={hogwarts}/>
@@ -600,7 +557,7 @@ function App() {
                         </a>
                     </div>
                 </div>
-            </div>
+            </div> */}
 
         </div>
 
